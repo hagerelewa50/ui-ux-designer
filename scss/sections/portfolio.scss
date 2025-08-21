@@ -1,0 +1,112 @@
+.Portfolio {
+    h2 {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+
+    @media (max-width: $sm) {
+        h2 {
+            font-size: 24px;
+            margin-bottom: 24px;
+        }
+    }
+
+    .container-nav-bill {
+        margin-bottom: 70px;
+
+        .nav {
+            gap: 18px;
+        }
+
+        @media (max-width: $sm) {
+            margin-bottom: 34px;
+
+            .nav {
+                gap: 14px;
+            }
+        }
+
+        .nav-link {
+            @extend%btn-standard;
+            border-radius: 8px;
+            color: #C6C6C6;
+            font-size: 16px;
+            font-weight: 700;
+            background-color: #FFFFFF14;
+            -webkit-border-radius: 8px;
+            -moz-border-radius: 8px;
+            -ms-border-radius: 8px;
+            -o-border-radius: 8px;
+            padding: 14px 40px;
+
+            @media (max-width: $sm) {
+                font-size: 14px;
+                padding: 10px 20px;
+            }
+
+            &:hover {
+                background-color: $maincolor;
+                color: #fff;
+            }
+
+            &.active {
+                background-color: $maincolor;
+                color: #fff;
+            }
+        }
+    }
+
+    .container-item-portfolio {
+        margin-right: -8.75px;
+        margin-left: -8.75px;
+
+        .container-item {
+            padding-left: 8.75px;
+            padding-right: 8.75px;
+        }
+
+        @media (max-width: $sm) {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            gap: 16px;
+            padding: 0 10px;
+
+            .container-item {
+                flex: 0 0 75%;
+                max-width: 75%;
+                scroll-snap-align: start;
+            }
+        }
+    }
+
+    .item-portfolio {
+        background-color: #FFFFFF14;
+        border-top-left-radius: 28px;
+        border-top-right-radius: 28px;
+        border-bottom-right-radius: 16px;
+        border-bottom-left-radius: 16px;
+
+        .item-portfolio-content {
+            padding: 16px;
+
+            p {
+                font-style: bold;
+                font-size: 16px;
+                font-weight: 700;
+                color: $secodColor;
+            }
+        }
+
+        @media (max-width: $sm) {
+            border-top-left-radius: 16px;
+            border-top-right-radius: 16px;
+
+            p {
+                font-size: 14px;
+            }
+        }
+
+    }
+}

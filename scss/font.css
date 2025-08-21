@@ -1,0 +1,36 @@
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Lato/Lato-Thin.ttf");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Lato/Lato-Light.ttf");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Lato/Lato-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Lato/Lato-Bold.ttf");
+  font-weight: 700;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Lato/Lato-Black.ttf");
+  font-weight: 900;
+  font-style: ExtraBold;
+}
+@font-face {
+  font-family: "K2D";
+  src: url("../assets/fonts/K2D/K2D-Bold.ttf");
+  font-weight: 700;
+  font-style: Bold;
+}/*# sourceMappingURL=font.css.map */

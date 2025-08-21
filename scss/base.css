@@ -1,0 +1,72 @@
+*,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+p {
+  padding: 0px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.secondary-btn, .primary-btn, .secondary-btn:hover {
+  padding: 12px 40px;
+  font-weight: 700;
+  text-align: center;
+}
+@media (max-width: 567px) {
+  .secondary-btn, .primary-btn, .secondary-btn:hover {
+    padding: 8px 20px;
+  }
+}
+
+.primary-btn, .secondary-btn:hover {
+  background: linear-gradient(94.36deg, #FD6F00 3.1%, #E46400 94.54%);
+  font-size: 16px;
+  color: #FFFFFF;
+}
+@media (max-width: 567px) {
+  .primary-btn, .secondary-btn:hover {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+.secondary-btn {
+  font-size: 20px;
+  color: #959595;
+  border: 2px solid #959595;
+}
+@media (max-width: 567px) {
+  .secondary-btn {
+    font-size: 14px;
+  }
+}
+.secondary-btn:hover {
+  font-size: 20px;
+}
+
+body {
+  background-color: #121212;
+  color: #fff;
+  font-family: "lato";
+}
+
+section {
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+@media (max-width: 567px) {
+  section {
+    padding: 50px 0px;
+  }
+}/*# sourceMappingURL=base.css.map */

@@ -1,0 +1,123 @@
+//colors
+$maincolor: #FD6F00;
+$secodColor: #959595;
+$bg-secondcolor: #FFFFFF0A;
+
+// === Breakpoints ===
+$sm: 567px;   // Small 
+$md: 768px;   // Medium 
+$lg: 992px;   // Large 
+$xl: 1200px;  // Extra large 
+$xxl: 1400px; // Extra extra large 
+
+
+
+*,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+p {
+    padding: 0px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+%header-info {
+    h2 {
+        font-size: 40px;
+        margin-bottom: 18px;
+
+        @media (max-width: $sm) {
+            font-size: 24px;
+            margin-bottom: 14px;
+        }
+    }
+
+    p {
+        color: #707070;
+        font-size: 20px;
+        font-weight: 500;
+    }
+}
+
+%btn-standard {
+    padding: 12px 40px;
+    font-weight: 700;
+    text-align: center;
+
+    @media (max-width: $sm) {
+        padding: 8px 20px;
+    }
+}
+
+%logo-design {
+    background: linear-gradient(90deg, #FA6E00 0%, #E60026 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: K2D;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 100%;
+}
+
+%icon-style {
+    width: 40px;
+    height: 40px;
+    background: $bg-secondcolor;
+    border: 0.7px solid #575757;
+}
+
+.primary-btn {
+    @extend %btn-standard;
+    background: linear-gradient(94.36deg, $maincolor 3.1%, #E46400 94.54%);
+    font-size: 16px;
+    color: #FFFFFF;
+
+    @media (max-width: $sm) {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}
+
+.secondary-btn {
+    @extend %btn-standard;
+    font-size: 20px;
+    color: $secodColor;
+    border: 2px solid $secodColor;
+
+    @media (max-width: $sm) {
+        font-size: 14px;
+    }
+
+    &:hover {
+        @extend .primary-btn;
+        font-size: 20px;
+    }
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: 'lato';
+}
+
+section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+
+    @media (max-width: $sm) {
+        padding: 50px 0px;
+    }
+}

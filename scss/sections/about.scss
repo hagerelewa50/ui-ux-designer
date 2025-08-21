@@ -1,0 +1,189 @@
+.about {
+    .about-container {
+        margin-bottom: 100px;
+
+        @media (max-width: $sm) {
+            margin-bottom: 70px;
+        }
+    }
+
+    .header-About {
+        @extend%header-info;
+        margin-bottom: 70px;
+    }
+
+    .designer-about {
+        min-height: 564.88px;
+
+        &--photo {
+            &--imglayer {
+                width: calc(100% - 43px);
+                height: calc(100% - 132px);
+                bottom: 0;
+
+                @media (max-width: $lg) {
+                    width: calc(100% - 92.28px);
+                    height: calc(100% - 14.68px);
+                }
+
+                background-color: #1B1B1B;
+                border-top-left-radius: 261.5px;
+                border-top-right-radius: 261.5px;
+                border-bottom-left-radius: 12px;
+                border-bottom-right-radius: 12px;
+                z-index: -1;
+            }
+
+            &--item {
+                max-width: calc(100% - 43px);
+
+            }
+        }
+    }
+
+    .content-about {
+        padding: 113px 0px 113px 101px;
+
+        p {
+            font-family: 'Lato';
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 190%;
+            color: $secodColor;
+            margin-bottom: 40px;
+            text-align: justify
+        }
+
+        span {
+            padding-left: 10px;
+
+        }
+
+        @media (max-width:991.98px) {
+            padding: 34px 6.85px 0 6.85px;
+            text-align: center;
+
+            p {
+                font-size: 16px;
+                font-weight: 400;
+                margin-bottom: 24px;
+            }
+
+            button {
+                font-size: 14px;
+                padding: 8px 16px;
+            }
+        }
+    }
+
+    .adobe {
+        .adobe-row {
+            column-gap: 69.25px;
+            row-gap: 40px;
+
+            @media (max-width:$md) {
+                column-gap: 10px;
+            }
+        }
+
+        .circle-box {
+            width: 200px;
+            text-align: center;
+
+            @media (max-width:$sm) {
+                width: 45%;
+            }
+
+            div {
+                width: 130px;
+                position: relative;
+            }
+
+            span {
+                svg {
+                    position: absolute;
+                    left: 50%;
+                    top: 50%;
+                    transform: translate(-50%, -50%);
+                }
+            }
+
+            svg {
+                overflow: initial;
+
+                circle {
+                    fill: none;
+                    stroke: #D9D9D933;
+                    stroke-width: 13px;
+                    transform: rotateY(180deg) rotateZ(270deg);
+                    transform-origin: 50% 50%;
+
+                    &:nth-child(2) {
+                        stroke: #E46400;
+                        stroke-linecap: round;
+                        position: relative;
+                        z-index: 1;
+                    }
+                }
+            }
+
+            &:nth-child(1) svg circle:nth-child(2) {
+                stroke-dasharray: calc(2 * 3.14159 * 65);
+                stroke-dashoffset: calc((2 * 3.14159 * 65) - ((2 * 3.14159 * 65) * 100) / 100);
+            }
+
+            &:nth-child(2) svg circle:nth-child(2) {
+                stroke-dasharray: calc(2 * 3.14159 * 65);
+                stroke-dashoffset: calc((2 * 3.14159 * 65) - ((2 * 3.14159 * 65) * 100) / 100);
+            }
+
+            &:nth-child(3) svg circle:nth-child(2) {
+                stroke-dasharray: calc(2 * 3.14159 * 65);
+                stroke-dashoffset: calc((2 * 3.14159 * 65) - ((2 * 3.14159 * 65) * 85) / 100);
+
+            }
+
+            &:nth-child(4) svg circle:nth-child(2) {
+                stroke-dasharray: calc(2 * 3.14159 * 65);
+                stroke-dashoffset: calc((2 * 3.14159 * 65) - ((2 * 3.14159 * 65) * 60) / 100);
+            }
+
+            &:nth-child(5) svg circle:nth-child(2) {
+                stroke-dasharray: calc(2 * 3.14159 * 65);
+                stroke-dashoffset: calc((2 * 3.14159 * 65) - ((2 * 3.14159 * 65) * 70) / 100);
+            }
+
+            .info-progress {
+                padding-top: 24px;
+
+                h5 {
+                    background: linear-gradient($maincolor, #E46400);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    font-size: 30px;
+                    font-weight: 700;
+                    line-height: 100%;
+                }
+
+                p {
+                    padding-top: 8px;
+                    font-weight: 700;
+                    font-size: 24px;
+                    line-height: 100%;
+                    color: #959595;
+                }
+
+                @media (max-width:$sm) {
+                    h5 {
+                        font-size: 24px;
+                    }
+
+                    p {
+                        font-size: 20px;
+                    }
+                }
+
+            }
+        }
+    }
+}
